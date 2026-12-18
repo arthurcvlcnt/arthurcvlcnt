@@ -24,6 +24,27 @@ Sou Arthur e tenho interesse em ciência de dados, machine learning e automaçã
   </tr>
 </table>
 
+## Tecnologias e ferramentas
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/%F0%9F%97%84%EF%B8%8F_SQL-336791?style=for-the-badge) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
+![Machine Learning](https://img.shields.io/badge/🧠_Machine_Learning-0F766E?style=for-the-badge) ![Automação](https://img.shields.io/badge/⚙_Automação-475569?style=for-the-badge)
+
+</div>
+
+<details>
+  <summary>💻 Como uso essas tecnologias</summary>
+  <br>
+  <ul>
+    <li><strong>Python</strong> — programação e análise de dados.</li>
+    <li><strong>SQL</strong> — consultas e organização de dados.</li>
+    <li><strong>pandas</strong> — manipulação e exploração de dados.</li>
+    <li><strong>Machine Learning</strong> — estudo e aplicação de modelos preditivos.</li>
+  </ul>
+</details>
+
 ## Projetos
 
 | Projeto | Área | Acessar |
