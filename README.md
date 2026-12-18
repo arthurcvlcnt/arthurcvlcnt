@@ -26,22 +26,30 @@ Sou Arthur e tenho interesse em ciência de dados, machine learning e automaçã
 
 ## Tecnologias e ferramentas
 
-<div align="center">
+### Linguagens e dados
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/%F0%9F%97%84%EF%B8%8F_SQL-336791?style=for-the-badge) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge) ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white) ![Julia](https://img.shields.io/badge/Julia-9558B2?style=for-the-badge&logo=julia&logoColor=white)
 
-![Machine Learning](https://img.shields.io/badge/🧠_Machine_Learning-0F766E?style=for-the-badge) ![Automação](https://img.shields.io/badge/⚙_Automação-475569?style=for-the-badge)
+### Ciência de dados e Machine Learning
 
-</div>
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+
+### LLMs e IA generativa
+
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-333333?style=for-the-badge&logo=ollama&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-0F766E?style=for-the-badge)
+
+### Automação e integrações
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white) ![Make](https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=make&logoColor=white) ![Zapier](https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge&logo=zapier&logoColor=white) ![APIs REST](https://img.shields.io/badge/APIs_REST-475569?style=for-the-badge)
 
 <details>
-  <summary>💻 Como uso essas tecnologias</summary>
+  <summary>🔎 Explorar as áreas de tecnologia</summary>
   <br>
   <ul>
-    <li><strong>Python</strong> — programação e análise de dados.</li>
-    <li><strong>SQL</strong> — consultas e organização de dados.</li>
-    <li><strong>pandas</strong> — manipulação e exploração de dados.</li>
-    <li><strong>Machine Learning</strong> — estudo e aplicação de modelos preditivos.</li>
+    <li><strong>Dados</strong> — consultas, análise e visualização.</li>
+    <li><strong>Machine Learning</strong> — treinamento e avaliação de modelos.</li>
+    <li><strong>LLMs</strong> — aplicações de linguagem e recuperação de informações.</li>
+    <li><strong>Automação</strong> — fluxos de trabalho e integrações entre serviços.</li>
   </ul>
 </details>
 
