@@ -1,8 +1,7 @@
+<a name="inicio"></a>
 <div align="center">
 
-<img src="./assets/profile-banner.svg" alt="Arthur Cavalcanti de Lima — Ciência de Dados, Machine Learning e Automação" width="100%">
-
-<br>
+<img src="./assets/profile-banner-v2.svg" alt="Arthur Cavalcanti de Lima — Ciência de Dados, Machine Learning e Automação" width="100%">
 
 [![Sobre](https://img.shields.io/badge/Sobre-2563EB?style=for-the-badge)](#sobre-mim) [![Tecnologias](https://img.shields.io/badge/Tecnologias-0F766E?style=for-the-badge)](#tecnologias) [![Projetos](https://img.shields.io/badge/Projetos-6D28D9?style=for-the-badge)](#projetos) [![Explorar](https://img.shields.io/badge/Explorar-475569?style=for-the-badge)](#explorar-áreas)
 
@@ -13,25 +12,13 @@
 <a name="sobre-mim"></a>
 <img src="./assets/section-sobre.svg" alt="Sobre mim" width="100%">
 
-Tenho interesse em construir soluções que conectem análise de dados, modelos de aprendizado de máquina e automação de processos. Meu perfil reúne projetos e estudos nessas áreas, além de desenvolvimento backend.
+Sou Arthur Cavalcanti de Lima. Meu foco é conectar análise de dados, aprendizado de máquina e automação para construir soluções práticas. Reúno aqui projetos e estudos nessas áreas, com interesse também em backend e IA generativa.
 
-### Ciência de Dados
+<img src="./assets/compact-dados.svg" alt="Ciência de Dados" width="100%">
 
-<img src="./assets/area-dados.svg" alt="Ciência de Dados — gráfico de análise" width="100%">
+<img src="./assets/compact-ml.svg" alt="Machine Learning" width="100%">
 
-Análise e visualização de dados para descobrir padrões e apoiar decisões.
-
-### Machine Learning
-
-<img src="./assets/area-ml.svg" alt="Machine Learning — rede de nós conectados" width="100%">
-
-Modelos que aprendem com dados para fazer previsões e identificar padrões.
-
-### Automação
-
-<img src="./assets/area-automacao.svg" alt="Automação — fluxo de etapas conectadas" width="100%">
-
-Integração de ferramentas e serviços para simplificar processos e reduzir tarefas repetitivas.
+<img src="./assets/compact-automacao.svg" alt="Automação" width="100%">
 
 <a name="tecnologias"></a>
 <img src="./assets/section-tecnologias.svg" alt="Tecnologias" width="100%">
@@ -58,65 +45,59 @@ Integração de ferramentas e serviços para simplificar processos e reduzir tar
 
 [Créditos e licenças dos ícones](./assets/stacks/LICENSES.txt)
 
-<a name="projetos"></a>
+ <a name="projetos"></a>
 <img src="./assets/section-projetos.svg" alt="Projetos" width="100%">
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📊 Ciência de Dados</h3>
-      <p>Repositório dedicado à área de dados.</p>
-      <img src="https://img.shields.io/badge/Área-Dados-0F766E?style=flat-square" alt="Dados">
-      <p><a href="https://github.com/arthurcvlcnt/ciencia-de-dados">Explorar repositório ↗</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚙️ Automação de atendimento</h3>
-      <p>Fluxo de qualificação de leads pelo WhatsApp.</p>
-      <img src="https://img.shields.io/badge/Área-Automação-6D28D9?style=flat-square" alt="Automação">
-      <p><a href="https://github.com/arthurcvlcnt/lead-bot-whatsapp">Explorar repositório ↗</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📱 Programação mobile</h3>
-      <p>Projetos e atividades de programação para dispositivos móveis.</p>
-      <img src="https://img.shields.io/badge/Área-Mobile-2563EB?style=flat-square" alt="Mobile">
-      <p><a href="https://github.com/arthurcvlcnt/Program-o-para-dispositvos-mov-is">Explorar repositório ↗</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🗂️ Todos os projetos</h3>
-      <p>Veja os demais repositórios disponíveis no meu perfil.</p>
-      <img src="https://img.shields.io/badge/GitHub-Repositórios-475569?style=flat-square" alt="Repositórios">
-      <p><a href="https://github.com/arthurcvlcnt?tab=repositories">Ver repositórios ↗</a></p>
-    </td>
-  </tr>
-</table>
+### ⚙️ Qualificação de leads via WhatsApp
+
+Fluxo automatizado que coleta respostas, calcula uma pontuação e envia um relatório para a empresa.
+
+**Tecnologias** · n8n · Evolution API · Python · PostgreSQL · Docker
+
+[Ver projeto ↗](https://github.com/arthurcvlcnt/lead-bot-whatsapp)
+
+| Projeto | Área |
+| --- | --- |
+| [Ciência de Dados ↗](https://github.com/arthurcvlcnt/ciencia-de-dados) | Estudos e projetos de dados |
+| [Programação Mobile ↗](https://github.com/arthurcvlcnt/Program-o-para-dispositvos-mov-is) | Desenvolvimento para dispositivos móveis |
+| [Perfil GitHub ↗](https://github.com/arthurcvlcnt/arthurcvlcnt) | Portfólio em Markdown e ilustrações SVG |
 
 <a name="explorar-áreas"></a>
 <img src="./assets/section-explorar.svg" alt="Explorar áreas" width="100%">
 
 <details>
-  <summary>📊 Dados e Machine Learning</summary>
-  <br>
-  <p>O fluxo de trabalho passa por consultas SQL, preparação com pandas, exploração dos dados e avaliação de modelos com bibliotecas como scikit-learn.</p>
+<summary>📊 Dados e Machine Learning</summary>
+
+SQL e pandas apoiam a preparação e exploração de dados. NumPy, Matplotlib e Seaborn ajudam nos cálculos e visualizações. Para modelos, exploro scikit-learn, PyTorch e TensorFlow.
+
 </details>
 
 <details>
-  <summary>💬 LLMs e IA generativa</summary>
-  <br>
-  <p>Exploro modelos de linguagem com OpenAI, Gemini e Ollama. LangChain e RAG permitem conectar modelos a fontes de informação.</p>
+<summary>💬 LLMs e IA generativa</summary>
+
+Exploro OpenAI, Gemini e Ollama, além de LangChain e recuperação de informações (RAG).
+
 </details>
 
 <details>
-  <summary>⚙️ Automação e backend</summary>
-  <br>
-  <p>APIs REST conectam serviços e aplicações. n8n e Make ajudam a organizar gatilhos, etapas e integrações em fluxos de trabalho.</p>
+<summary>⚙️ Automação e backend</summary>
+
+No projeto de WhatsApp, o n8n organiza a conversa e a integração com a Evolution API. Python participa da pontuação e o PostgreSQL armazena os dados.
+
+```mermaid
+flowchart LR
+  A[WhatsApp] --> B[Evolution API]
+  B --> C[n8n]
+  C --> D[Pontuação em Python]
+  D --> E[Relatório]
+```
+
 </details>
 
 ---
 
 <div align="center">
 
-[Ver todos os repositórios](https://github.com/arthurcvlcnt?tab=repositories) · [Voltar ao topo](#arthur-cavalcanti-de-lima)
+[Contato profissional pelo GitHub](https://github.com/arthurcvlcnt/arthurcvlcnt/issues) · [Todos os repositórios](https://github.com/arthurcvlcnt?tab=repositories) · [Voltar ao topo](#inicio)
 
 </div>
