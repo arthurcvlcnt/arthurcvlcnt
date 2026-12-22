@@ -19,49 +19,19 @@ Tenho interesse em construir soluções que conectem análise de dados, modelos 
 
 <img src="./assets/area-dados.svg" alt="Ciência de Dados — gráfico de análise" width="100%">
 
-A ciência de dados combina programação, estatística e conhecimento do problema para transformar dados em informações úteis. O trabalho inclui entender a origem dos dados, verificar sua qualidade e comunicar descobertas com clareza.
-
-**Como funciona**
-
-1. **Coletar e preparar** — consultar bases com SQL, tratar valores ausentes e padronizar formatos com pandas.
-2. **Explorar** — investigar distribuições, tendências e relações entre variáveis com estatística e gráficos.
-3. **Comunicar** — apresentar resultados e limitações para apoiar decisões.
-
-> **Exemplo prático** — analisar vendas por período para identificar padrões de demanda e orientar o planejamento de estoque.
-
----
+Análise e visualização de dados para descobrir padrões e apoiar decisões.
 
 ### Machine Learning
 
 <img src="./assets/area-ml.svg" alt="Machine Learning — rede de nós conectados" width="100%">
 
-Machine Learning utiliza exemplos para ajustar modelos capazes de fazer previsões ou identificar padrões em novos dados. A avaliação ajuda a entender se o modelo generaliza e onde pode falhar.
-
-**Como funciona**
-
-1. **Definir o objetivo** — escolher o que prever e uma métrica adequada ao problema.
-2. **Treinar** — separar dados de treino e teste, preparar variáveis e comparar modelos.
-3. **Avaliar** — medir o desempenho em dados não vistos e investigar erros e limitações.
-
-> **Exemplo prático** — estimar a demanda de um produto usando históricos de vendas e comparar as previsões com os valores reais.
-
----
+Modelos que aprendem com dados para fazer previsões e identificar padrões.
 
 ### Automação
 
 <img src="./assets/area-automacao.svg" alt="Automação — fluxo de etapas conectadas" width="100%">
 
-A automação conecta tarefas e serviços para executar processos de forma consistente. Ferramentas como n8n e Make permitem criar fluxos com gatilhos, condições e chamadas a APIs.
-
-**Como funciona**
-
-1. **Acionar** — receber um evento, executar em horário definido ou iniciar manualmente.
-2. **Processar** — validar dados, aplicar condições e enviar informações aos serviços necessários.
-3. **Acompanhar** — registrar resultados, tratar falhas e revisar etapas que exigem intervenção humana.
-
-> **Exemplo prático** — receber um contato, validar seus dados e encaminhá-lo ao atendimento, registrando falhas para revisão.
-
-
+Integração de ferramentas e serviços para simplificar processos e reduzir tarefas repetitivas.
 
 <a name="tecnologias"></a>
 <img src="./assets/section-tecnologias.svg" alt="Tecnologias" width="100%">
