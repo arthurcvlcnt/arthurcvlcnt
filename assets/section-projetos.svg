@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 86" width="960" height="86" role="img"><title>Projetos</title>
+<defs><linearGradient id="bg"><stop stop-color="#101a35"/><stop offset=".65" stop-color="#6d28d9"/><stop offset="1" stop-color="#172554"/></linearGradient><linearGradient id="line"><stop stop-color="#c084fc"/><stop offset="1" stop-color="#c084fc" stop-opacity="0"/></linearGradient><pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0V18" stroke="#fff" stroke-opacity=".09" fill="none"/></pattern><clipPath id="clip"><rect width="960" height="86" rx="12"/></clipPath></defs>
+<g clip-path="url(#clip)"><rect width="960" height="86" fill="url(#bg)"/><rect width="960" height="86" fill="url(#grid)"/>
+<g transform="translate(47 43)" stroke="#c084fc" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle r="29" stroke-opacity=".4"/><path d="M-24-13h18l5 6h25v25h-48zM-24-13v-6h19l6 6h25v6"/></g>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="94" y="31" font-size="11" letter-spacing="2.5" fill="#c084fc" font-weight="600">SEÇÃO 03</text><text x="93" y="62" font-size="30" fill="#f8fafc" font-weight="700">Projetos</text></g>
+<path d="M340 68H610L633 45H705L728 24H960" stroke="url(#line)" stroke-width="1.6" fill="none"/><g stroke="#c084fc" fill="none" opacity=".35"><path d="M742 86l80-86M772 86l80-86M802 86l80-86M832 86l80-86M862 86l80-86"/></g>
+<g fill="#c084fc"><circle cx="633" cy="45" r="3"/><circle cx="705" cy="45" r="3"/><circle cx="728" cy="24" r="3"/></g></g></svg>
