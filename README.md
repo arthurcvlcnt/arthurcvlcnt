@@ -38,23 +38,25 @@ Integração de ferramentas e serviços para simplificar processos e reduzir tar
 
 ### Dados e análise
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+<img src="./assets/stacks/dados.svg" alt="Python, SQL, pandas, NumPy, Matplotlib e Seaborn" width="100%">
 
 ### Machine Learning
 
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+<img src="./assets/stacks/ml.svg" alt="scikit-learn, PyTorch e TensorFlow" width="100%">
 
 ### Backend
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-D4B830?style=for-the-badge&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Java](https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/C-555555?style=for-the-badge) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+<img src="./assets/stacks/backend.svg" alt="Python, JavaScript, TypeScript, Java, C e Kotlin" width="100%">
 
 ### LLMs e IA generativa
 
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-333333?style=for-the-badge&logo=ollama&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-0F766E?style=for-the-badge)
+<img src="./assets/stacks/llms.svg" alt="OpenAI, Gemini, LangChain, Ollama e RAG" width="100%">
 
 ### Automação e integrações
 
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white) ![Make](https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=make&logoColor=white) ![APIs REST](https://img.shields.io/badge/APIs_REST-475569?style=for-the-badge)
+<img src="./assets/stacks/automacao.svg" alt="n8n, Make e APIs REST" width="100%">
+
+[Créditos e licenças dos ícones](./assets/stacks/LICENSES.txt)
 
 <a name="projetos"></a>
 <img src="./assets/section-projetos.svg" alt="Projetos" width="100%">
