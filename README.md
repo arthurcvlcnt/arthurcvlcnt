@@ -6,7 +6,7 @@
 
 Dados, código e integrações para transformar problemas em soluções práticas.
 
-[Sobre](#sobre-mim) · [Tecnologias](#tecnologias) · [Projetos](#projetos) · [Explorar](#explorar-areas)
+[Sobre](#sobre-mim) · [Tecnologias](#tecnologias) · [Projetos](#projetos) · [Explorar](#explorar-áreas)
 
 </div>
 
