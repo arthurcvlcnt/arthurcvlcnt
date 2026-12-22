@@ -1,12 +1,10 @@
 <div align="center">
 
-# Arthur Cavalcanti de Lima
+<img src="./assets/profile-banner.svg" alt="Arthur Cavalcanti de Lima — Ciência de Dados, Machine Learning e Automação" width="100%">
 
-### Ciência de Dados · Machine Learning · Automação
+<br>
 
-Dados, código e integrações para transformar problemas em soluções práticas.
-
-[Sobre](#sobre-mim) · [Tecnologias](#tecnologias) · [Projetos](#projetos) · [Explorar](#explorar-áreas)
+[![Sobre](https://img.shields.io/badge/Sobre-2563EB?style=for-the-badge)](#sobre-mim) [![Tecnologias](https://img.shields.io/badge/Tecnologias-0F766E?style=for-the-badge)](#tecnologias) [![Projetos](https://img.shields.io/badge/Projetos-6D28D9?style=for-the-badge)](#projetos) [![Explorar](https://img.shields.io/badge/Explorar-475569?style=for-the-badge)](#explorar-áreas)
 
 </div>
 
@@ -48,11 +46,36 @@ Tenho interesse em construir soluções que conectem análise de dados, modelos 
 
 ## Projetos
 
-| Projeto | Área | Acessar |
-| --- | --- | --- |
-| Ciência de Dados | Análise de dados | [Abrir repositório ↗](https://github.com/arthurcvlcnt/ciencia-de-dados) |
-| Automação de atendimento | Integrações | [Abrir repositório ↗](https://github.com/arthurcvlcnt/lead-bot-whatsapp) |
-| Programação para dispositivos móveis | Mobile | [Abrir repositório ↗](https://github.com/arthurcvlcnt/Program-o-para-dispositvos-mov-is) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📊 Ciência de Dados</h3>
+      <p>Repositório dedicado à área de dados.</p>
+      <img src="https://img.shields.io/badge/Área-Dados-0F766E?style=flat-square" alt="Dados">
+      <p><a href="https://github.com/arthurcvlcnt/ciencia-de-dados">Explorar repositório ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚙️ Automação de atendimento</h3>
+      <p>Fluxo de qualificação de leads pelo WhatsApp.</p>
+      <img src="https://img.shields.io/badge/Área-Automação-6D28D9?style=flat-square" alt="Automação">
+      <p><a href="https://github.com/arthurcvlcnt/lead-bot-whatsapp">Explorar repositório ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📱 Programação mobile</h3>
+      <p>Projetos e atividades de programação para dispositivos móveis.</p>
+      <img src="https://img.shields.io/badge/Área-Mobile-2563EB?style=flat-square" alt="Mobile">
+      <p><a href="https://github.com/arthurcvlcnt/Program-o-para-dispositvos-mov-is">Explorar repositório ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🗂️ Todos os projetos</h3>
+      <p>Veja os demais repositórios disponíveis no meu perfil.</p>
+      <img src="https://img.shields.io/badge/GitHub-Repositórios-475569?style=flat-square" alt="Repositórios">
+      <p><a href="https://github.com/arthurcvlcnt?tab=repositories">Ver repositórios ↗</a></p>
+    </td>
+  </tr>
+</table>
 
 ## Explorar áreas
 
