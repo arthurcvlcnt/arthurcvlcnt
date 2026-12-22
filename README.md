@@ -38,23 +38,23 @@ Integração de ferramentas e serviços para simplificar processos e reduzir tar
 
 ### Dados e análise
 
-<img src="./assets/stacks/dados.svg" alt="Python, SQL, pandas, NumPy, Matplotlib e Seaborn" width="100%">
+<img src="./assets/stacks/dados.svg" alt="Python, SQL, pandas, NumPy, Matplotlib e Seaborn" width="336">
 
 ### Machine Learning
 
-<img src="./assets/stacks/ml.svg" alt="scikit-learn, PyTorch e TensorFlow" width="100%">
+<img src="./assets/stacks/ml.svg" alt="scikit-learn, PyTorch e TensorFlow" width="168">
 
 ### Backend
 
-<img src="./assets/stacks/backend.svg" alt="Python, JavaScript, TypeScript, Java, C e Kotlin" width="100%">
+<img src="./assets/stacks/backend.svg" alt="Python, JavaScript, TypeScript, Java, C e Kotlin" width="336">
 
 ### LLMs e IA generativa
 
-<img src="./assets/stacks/llms.svg" alt="OpenAI, Gemini, LangChain, Ollama e RAG" width="100%">
+<img src="./assets/stacks/llms.svg" alt="OpenAI, Gemini, LangChain, Ollama e RAG" width="280">
 
 ### Automação e integrações
 
-<img src="./assets/stacks/automacao.svg" alt="n8n, Make e APIs REST" width="100%">
+<img src="./assets/stacks/automacao.svg" alt="n8n, Make e APIs REST" width="168">
 
 [Créditos e licenças dos ícones](./assets/stacks/LICENSES.txt)
 
