@@ -10,7 +10,8 @@
 
 ---
 
-## Sobre mim
+<a name="sobre-mim"></a>
+<img src="./assets/section-sobre.svg" alt="Sobre mim" width="100%">
 
 Tenho interesse em construir soluções que conectem análise de dados, modelos de aprendizado de máquina e automação de processos. Meu perfil reúne projetos e estudos nessas áreas, além de desenvolvimento backend.
 
@@ -22,7 +23,8 @@ Tenho interesse em construir soluções que conectem análise de dados, modelos 
   </tr>
 </table>
 
-## Tecnologias
+<a name="tecnologias"></a>
+<img src="./assets/section-tecnologias.svg" alt="Tecnologias" width="100%">
 
 ### Dados e análise
 
@@ -44,7 +46,8 @@ Tenho interesse em construir soluções que conectem análise de dados, modelos 
 
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white) ![Make](https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=make&logoColor=white) ![APIs REST](https://img.shields.io/badge/APIs_REST-475569?style=for-the-badge)
 
-## Projetos
+<a name="projetos"></a>
+<img src="./assets/section-projetos.svg" alt="Projetos" width="100%">
 
 <table>
   <tr>
@@ -77,7 +80,8 @@ Tenho interesse em construir soluções que conectem análise de dados, modelos 
   </tr>
 </table>
 
-## Explorar áreas
+<a name="explorar-áreas"></a>
+<img src="./assets/section-explorar.svg" alt="Explorar áreas" width="100%">
 
 <details>
   <summary>📊 Dados e Machine Learning</summary>
